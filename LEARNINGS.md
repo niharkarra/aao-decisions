@@ -1,6 +1,6 @@
 # Learnings from AAO EB-1A (B2 / I-140 extraordinary ability) decisions
 
-Sample: 402 non-precedent AAO decisions, Aug 2025 to Sep 2026, downloaded from the USCIS B2 category listing. The listing pagination was uneven, so the set may be incomplete. Counts below are keyword matches, not a hand coding of every case. Not legal advice.
+Sample: 402 non-precedent AAO decisions, May 2025 to Nov 2026, downloaded from the USCIS B2 category listing. The listing pagination was uneven, so the set may be incomplete. Counts below are keyword matches, not a hand coding of every case. Not legal advice.
 
 ## Outcomes (index.csv)
 - Dismissed: 310 (77%). Remanded: 55 (14%, mostly procedural: an unexplained or untimely USCIS decision, not a win). Motions dismissed: 34. Sustained: 2. Petition denied: 1.
